@@ -1,5 +1,7 @@
 # Pixel Cosmos
 
+![Pixel Cosmos: the Sun, eight planets, Earth with its Moon, and a drifting astronaut](assets/preview.png)
+
 A pixel-art solar system theme for the Claude desktop and mobile apps. The backdrop is a generated
 320x180 pixel scene: the Sun glowing in the top-left corner, and all eight planets resting on dotted
 orbits around it. Earth shows real continents (Natural Earth 110m land, public domain) under a soft
