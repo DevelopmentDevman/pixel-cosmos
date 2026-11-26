@@ -1,0 +1,5 @@
+{
+  "name": "pixel-cosmos",
+  "owner": { "name": "DevelopmentDevman" },
+  "plugins": [{ "name": "pixel-cosmos", "source": "./" }]
+}
