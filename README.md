@@ -31,6 +31,18 @@ claude plugin install pixel-cosmos --marketplace DevelopmentDevman/pixel-cosmos
 In the desktop app, where `/plugin` does not run: click + next to the prompt box, then Plugins,
 Add marketplace with `DevelopmentDevman/pixel-cosmos`, then Add plugin.
 
+## Turning it on and off
+
+Type these at the prompt in any chat:
+
+```
+/pixel-cosmos on
+/pixel-cosmos off
+/pixel-cosmos
+```
+
+`/pixel-cosmos` on its own switches between on and off. Your choice is remembered, so new chats start the way you left it.
+
 ## Credits
 
 Earth's coastlines come from [Natural Earth](https://www.naturalearthdata.com/) 110m land, which is
